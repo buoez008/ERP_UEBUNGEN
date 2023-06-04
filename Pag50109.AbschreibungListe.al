@@ -4,8 +4,6 @@ page 50109 "Abschreibung Liste"
     ApplicationArea = All;
     UsageCategory = Lists;
     SourceTable = Abschreibung;
-    Editable = false;
-    SourceTableView = sorting(Fahrtbeginn) order(ascending);
 
     layout
     {
@@ -13,11 +11,6 @@ page 50109 "Abschreibung Liste"
         {
             repeater(GroupName)
             {
-                field(Name; NameSource)
-                {
-                    ApplicationArea = All;
-
-                }
 
                 field(Fahrzeug; Rec.Fahrzeug)
                 {

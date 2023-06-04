@@ -39,26 +39,15 @@ page 50105 Fahrzeug
                 field(Kilometerstand; Rec.Kilometerstand)
                 {
                     ApplicationArea = All;
-                    DrillDownPageId = "Fahrt Liste"
-                    Editable = false;
                 }
 
                 field("Anhängerkupplung"; Rec."Anhängerkupplung")
                 {
                     ApplicationArea = All;
                 }
-                field(Name; NameSource)
-                {
-                    ApplicationArea = All;
-
-                }
             }
             group(Abschreibung)
-             field(Name; NameSource)
-                {
-                 ApplicationArea = All;
-
-                }
+            {
 
                 field(Kaufpreis; Rec.Kaufpreis)
                 {
@@ -73,9 +62,8 @@ page 50105 Fahrzeug
                 field(Restbuchwert; Rec.Restbuchwert)
                 {
                     ApplicationArea = All;
-                    DrillDownPageId = "Abschreibung Liste";
-                    Editable = false;
                 }
             }
         }
     }
+}

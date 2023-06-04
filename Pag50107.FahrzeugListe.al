@@ -1,11 +1,9 @@
-page 50107 Fahrzeug Liste
+page 50107 "Fahrzeug Liste"
 {
     PageType = List;
     ApplicationArea = All;
     UsageCategory = Lists;
     SourceTable = Fahrzeug;
-    Editable = false;
-    SourceTableView = sorting(Fahrtbeginn) order(ascending);
 
     layout
     {
@@ -13,11 +11,6 @@ page 50107 Fahrzeug Liste
         {
             repeater(GroupName)
             {
-                field(Name; NameSource)
-                {
-                    ApplicationArea = All;
-
-                }
 
                 field(Kennzeichen; Rec.Kennzeichen)
                 {
@@ -47,11 +40,7 @@ page 50107 Fahrzeug Liste
         }
         area(Factboxes)
         {
-            part(Fahrtlistfactbox; "Fahrt List Factbox")
-            {
-                SubPageView = sorting(Fahrtbeginn) order(descending);
-                SubPageLink = Fahrzeug = field(Kennzeichen);
-            }
+
         }
     }
 
@@ -59,15 +48,10 @@ page 50107 Fahrzeug Liste
     {
         area(Processing)
         {
-            action(Karte)
+            action(ActionName)
             {
                 ApplicationArea = All;
-                RunObject = page Fahrzeug;
-                RunPageLink = Kennzeichen = field(Kennzeichen);
-                Promoted = true;
-                PromotedCategory = Process;
-                PromotedIsBig = true;
-                Image = AnalysisView;
+
                 trigger OnAction();
                 begin
 

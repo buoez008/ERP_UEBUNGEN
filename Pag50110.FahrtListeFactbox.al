@@ -5,7 +5,6 @@ page 50110 "Fahrt List Factbox"
     UsageCategory = Lists;
     SourceTable = Fahrt;
     Editable = false;
-    SourceTableView = sorting(Fahrtbeginn) order(ascending);
 
     layout
     {
@@ -17,35 +16,15 @@ page 50110 "Fahrt List Factbox"
                 {
                     ApplicationArea = All;
                 }
-                field(Zweck der Fahrt;
-                    Rec.Zweck der Fahrt)
+                field("Zweck der Fahrt";
+                Rec."Zweck der Fahrt")
                 {
                     ApplicationArea = All;
                 }
-                field(Gefahrene KM; Rec.Gefahrene KM)
+                field("Gefahrene KM"; Rec."Gefahrene KM")
                 {
                     ApplicationArea = All;
                 }
-            }
-        }
-        area(Factboxes)
-        {
-
-        }
-    }
-
-    actions
-    {
-        area(Processing)
-        {
-            action(ActionName)
-            {
-                ApplicationArea = All;
-
-                trigger OnAction();
-                begin
-
-                end;
             }
         }
     }

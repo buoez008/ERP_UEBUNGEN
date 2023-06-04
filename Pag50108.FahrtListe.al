@@ -4,8 +4,6 @@ page 50108 "Fahrt Liste"
     ApplicationArea = All;
     UsageCategory = Lists;
     SourceTable = Fahrt;
-    Editable = false;
-    SourceTableView = sorting(Fahrtbeginn) order(ascending);
 
     layout
     {
@@ -13,11 +11,6 @@ page 50108 "Fahrt Liste"
         {
             repeater(GroupName)
             {
-                field(Name; NameSource)
-                {
-                    ApplicationArea = All;
-
-                }
 
                 field(Fahrer; Rec.Fahrer)
                 {
@@ -43,18 +36,18 @@ page 50108 "Fahrt Liste"
                     ApplicationArea = All;
                 }
 
-                field(Zweck der Fahrt;
-                    Rec.Zweck der Fahrt)
+                field("Zweck der Fahrt";
+                Rec."Zweck der Fahrt")
                 {
                     ApplicationArea = All;
                 }
 
-                field(KM Fahrtbeginn; Rec.Fahrtbeginn)
+                field("KM Fahrtbeginn"; Rec.Fahrtbeginn)
                 {
                     ApplicationArea = All;
                 }
 
-                field(Gefahrene KM; Rec.Gefahrene KM)
+                field("Gefahrene KM"; Rec."Gefahrene KM")
                 {
                     ApplicationArea = All;
                 }
@@ -70,15 +63,9 @@ page 50108 "Fahrt Liste"
     {
         area(Processing)
         {
-            action(Karte)
+            action(ActionName)
             {
                 ApplicationArea = All;
-                RunObject = Page "Fahrt";
-                RunPageLink = Nummer = field(Nummer);
-                Promoted = true;
-                PromotedCategory = Process;
-                PromotedIsBig = true;
-                Image = AnalysisView;
 
                 trigger OnAction();
                 begin
